@@ -1,0 +1,6 @@
+All sieve ranges agree with bounds.txt.
+Verified 55 certificates by exact rational arithmetic.
+34 used the fractional part of E(0,0).
+19 used a strict polynomial sign.
+1 used a congruence modulo 37.
+1 used a congruence modulo 53.

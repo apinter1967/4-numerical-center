@@ -1,0 +1,20 @@
+PARI stack size set to 180000000 bytes, maximum size set to 180002816
+Running check_gram.gp
+Gram 1 OK
+Gram 2 OK
+Gram 3 OK
+Gram 4 OK
+Gram 5 OK
+Gram 6 OK
+Gram 7 OK
+Gram 8 OK
+All eight squared lengths exceed 10^5200.
+Running local_test.gp
+p=2  local norm dimension 2  surviving S-unit dimension 13
+p=3  local norm dimension 1  surviving S-unit dimension 12
+p=5  local norm dimension 0  surviving S-unit dimension 12
+p=13  local norm dimension 1  surviving S-unit dimension 12
+p=1511  local norm dimension 2  surviving S-unit dimension 11
+p=541391  local norm dimension 2  surviving S-unit dimension 11
+Fake dimension <= 4
+Alternative local checks passed.
